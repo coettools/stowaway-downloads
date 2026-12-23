@@ -7,7 +7,7 @@ This repository holds only the downloads. Get Stowaway from the [releases](../..
 Each release lists the SHA-256 checksum of its files. To check a download in PowerShell:
 
 ```powershell
-Get-FileHash .\StowawaySetup-1.1.0.exe
+Get-FileHash .\StowawaySetup-1.4.0.exe
 ```
 
 Stowaway isn't affiliated with or endorsed by Grinding Gear Games.
